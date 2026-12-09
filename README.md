@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36073366/README.md)
 # Ball am Faden im Rohr
 
 Python-Simulation einer gekoppelten Drehbewegung im Rahmen des Moduls **Simulation technischer Systeme (STS)**. Das Programm visualisiert die gekoppelte Bewegung eines rotierenden Balls, der über einen Faden durch ein Rohr mit einer hängenden Masse verbunden ist.
