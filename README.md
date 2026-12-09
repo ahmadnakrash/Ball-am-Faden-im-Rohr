@@ -4,6 +4,10 @@ Python-Simulation einer gekoppelten Drehbewegung im Rahmen des Moduls **Simulati
 
 Ziel ist es, den Zusammenhang zwischen Drehimpuls, Winkelgeschwindigkeit, Bahnradius und hängender Masse anschaulich zu untersuchen.
 
+## Simulationsvorschau
+
+![Ball am Faden im Rohr](simulation-vorschau.png)
+
 ## Funktionen
 
 - Animierte Draufsicht des rotierenden Balls und Seitenansicht der hängenden Masse
